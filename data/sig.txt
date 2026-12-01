@@ -1,0 +1,103 @@
+You have chosen to measure elapsed time instead of user CPU time.
+Doing rsa512 keygen ops for 3s: 1106 rsa512 signature keygen ops in 3.00s
+Doing rsa512 signs ops for 3s: 93596 rsa512 signature sign ops in 3.00s
+Doing rsa512 verify ops for 3s: 1655957 rsa512 signature verify ops in 3.00s
+Doing rsa1024 keygen ops for 3s: 437 rsa1024 signature keygen ops in 3.00s
+Doing rsa1024 signs ops for 3s: 44124 rsa1024 signature sign ops in 3.00s
+Doing rsa1024 verify ops for 3s: 689003 rsa1024 signature verify ops in 3.00s
+Doing rsa2048 keygen ops for 3s: 73 rsa2048 signature keygen ops in 3.03s
+Doing rsa2048 signs ops for 3s: 6628 rsa2048 signature sign ops in 3.00s
+Doing rsa2048 verify ops for 3s: 219300 rsa2048 signature verify ops in 3.00s
+Doing rsa3072 keygen ops for 3s: 28 rsa3072 signature keygen ops in 3.07s
+Doing rsa3072 signs ops for 3s: 2206 rsa3072 signature sign ops in 3.00s
+Doing rsa3072 verify ops for 3s: 109057 rsa3072 signature verify ops in 3.00s
+Doing rsa4096 keygen ops for 3s: 7 rsa4096 signature keygen ops in 3.23s
+Doing rsa4096 signs ops for 3s: 985 rsa4096 signature sign ops in 3.00s
+Doing rsa4096 verify ops for 3s: 63749 rsa4096 signature verify ops in 3.00s
+Doing rsa7680 keygen ops for 3s: 1 rsa7680 signature keygen ops in 5.69s
+Doing rsa7680 signs ops for 3s: 102 rsa7680 signature sign ops in 3.00s
+Doing rsa7680 verify ops for 3s: 18398 rsa7680 signature verify ops in 3.00s
+Doing rsa15360 keygen ops for 3s: 1 rsa15360 signature keygen ops in 45.44s
+Doing rsa15360 signs ops for 3s: 21 rsa15360 signature sign ops in 3.15s
+Doing rsa15360 verify ops for 3s: 4929 rsa15360 signature verify ops in 3.00s
+Doing dsa1024 keygen ops for 3s: 23289 dsa1024 signature keygen ops in 3.00s
+Doing dsa1024 signs ops for 3s: 28440 dsa1024 signature sign ops in 3.00s
+Doing dsa1024 verify ops for 3s: 49013 dsa1024 signature verify ops in 3.00s
+Doing dsa2048 keygen ops for 3s: 7577 dsa2048 signature keygen ops in 3.00s
+Doing dsa2048 signs ops for 3s: 11829 dsa2048 signature sign ops in 3.00s
+Doing dsa2048 verify ops for 3s: 16666 dsa2048 signature verify ops in 3.00s
+Doing ML-DSA-44 keygen ops for 3s: 28785 ML-DSA-44 signature keygen ops in 3.00s
+Doing ML-DSA-44 signs ops for 3s: 5147 ML-DSA-44 signature sign ops in 3.00s
+Doing ML-DSA-44 verify ops for 3s: 26084 ML-DSA-44 signature verify ops in 3.00s
+Doing ML-DSA-65 keygen ops for 3s: 16787 ML-DSA-65 signature keygen ops in 3.00s
+Doing ML-DSA-65 signs ops for 3s: 3220 ML-DSA-65 signature sign ops in 3.00s
+Doing ML-DSA-65 verify ops for 3s: 16819 ML-DSA-65 signature verify ops in 3.00s
+Doing ML-DSA-87 keygen ops for 3s: 11467 ML-DSA-87 signature keygen ops in 3.01s
+Doing ML-DSA-87 signs ops for 3s: 2812 ML-DSA-87 signature sign ops in 3.00s
+Doing ML-DSA-87 verify ops for 3s: 10932 ML-DSA-87 signature verify ops in 3.00s
+Doing SLH-DSA-SHA2-128s keygen ops for 3s: 33 SLH-DSA-SHA2-128s signature keygen ops in 3.06s
+Doing SLH-DSA-SHA2-128s signs ops for 3s: 5 SLH-DSA-SHA2-128s signature sign ops in 3.54s
+Doing SLH-DSA-SHA2-128s verify ops for 3s: 4299 SLH-DSA-SHA2-128s signature verify ops in 3.00s
+Doing SLH-DSA-SHA2-128f keygen ops for 3s: 2013 SLH-DSA-SHA2-128f signature keygen ops in 3.01s
+Doing SLH-DSA-SHA2-128f signs ops for 3s: 87 SLH-DSA-SHA2-128f signature sign ops in 3.02s
+Doing SLH-DSA-SHA2-128f verify ops for 3s: 1468 SLH-DSA-SHA2-128f signature verify ops in 3.00s
+Doing SLH-DSA-SHA2-192s keygen ops for 3s: 23 SLH-DSA-SHA2-192s signature keygen ops in 3.11s
+Doing SLH-DSA-SHA2-192s signs ops for 3s: 3 SLH-DSA-SHA2-192s signature sign ops in 3.79s
+Doing SLH-DSA-SHA2-192s verify ops for 3s: 2958 SLH-DSA-SHA2-192s signature verify ops in 3.00s
+Doing SLH-DSA-SHA2-192f keygen ops for 3s: 1407 SLH-DSA-SHA2-192f signature keygen ops in 3.00s
+Doing SLH-DSA-SHA2-192f signs ops for 3s: 54 SLH-DSA-SHA2-192f signature sign ops in 3.03s
+Doing SLH-DSA-SHA2-192f verify ops for 3s: 992 SLH-DSA-SHA2-192f signature verify ops in 3.00s
+Doing SLH-DSA-SHA2-256s keygen ops for 3s: 34 SLH-DSA-SHA2-256s signature keygen ops in 3.05s
+Doing SLH-DSA-SHA2-256s signs ops for 3s: 3 SLH-DSA-SHA2-256s signature sign ops in 3.37s
+Doing SLH-DSA-SHA2-256s verify ops for 3s: 1953 SLH-DSA-SHA2-256s signature verify ops in 3.00s
+Doing SLH-DSA-SHA2-256f keygen ops for 3s: 537 SLH-DSA-SHA2-256f signature keygen ops in 3.00s
+Doing SLH-DSA-SHA2-256f signs ops for 3s: 27 SLH-DSA-SHA2-256f signature sign ops in 3.10s
+Doing SLH-DSA-SHA2-256f verify ops for 3s: 983 SLH-DSA-SHA2-256f signature verify ops in 3.00s
+Doing SLH-DSA-SHAKE-128s keygen ops for 3s: 29 SLH-DSA-SHAKE-128s signature keygen ops in 3.07s
+Doing SLH-DSA-SHAKE-128s signs ops for 3s: 4 SLH-DSA-SHAKE-128s signature sign ops in 3.22s
+Doing SLH-DSA-SHAKE-128s verify ops for 3s: 3415 SLH-DSA-SHAKE-128s signature verify ops in 3.00s
+Doing SLH-DSA-SHAKE-128f keygen ops for 3s: 1794 SLH-DSA-SHAKE-128f signature keygen ops in 3.00s
+Doing SLH-DSA-SHAKE-128f signs ops for 3s: 78 SLH-DSA-SHAKE-128f signature sign ops in 3.02s
+Doing SLH-DSA-SHAKE-128f verify ops for 3s: 1328 SLH-DSA-SHAKE-128f signature verify ops in 3.00s
+Doing SLH-DSA-SHAKE-192s keygen ops for 3s: 20 SLH-DSA-SHAKE-192s signature keygen ops in 3.12s
+Doing SLH-DSA-SHAKE-192s signs ops for 3s: 3 SLH-DSA-SHAKE-192s signature sign ops in 4.28s
+Doing SLH-DSA-SHAKE-192s verify ops for 3s: 2426 SLH-DSA-SHAKE-192s signature verify ops in 3.00s
+Doing SLH-DSA-SHAKE-192f keygen ops for 3s: 1218 SLH-DSA-SHAKE-192f signature keygen ops in 3.00s
+Doing SLH-DSA-SHAKE-192f signs ops for 3s: 48 SLH-DSA-SHAKE-192f signature sign ops in 3.01s
+Doing SLH-DSA-SHAKE-192f verify ops for 3s: 904 SLH-DSA-SHAKE-192f signature verify ops in 3.00s
+Doing SLH-DSA-SHAKE-256s keygen ops for 3s: 30 SLH-DSA-SHAKE-256s signature keygen ops in 3.09s
+Doing SLH-DSA-SHAKE-256s signs ops for 3s: 3 SLH-DSA-SHAKE-256s signature sign ops in 3.73s
+Doing SLH-DSA-SHAKE-256s verify ops for 3s: 1758 SLH-DSA-SHAKE-256s signature verify ops in 3.01s
+Doing SLH-DSA-SHAKE-256f keygen ops for 3s: 463 SLH-DSA-SHAKE-256f signature keygen ops in 3.00s
+Doing SLH-DSA-SHAKE-256f signs ops for 3s: 24 SLH-DSA-SHAKE-256f signature sign ops in 3.13s
+Doing SLH-DSA-SHAKE-256f verify ops for 3s: 873 SLH-DSA-SHAKE-256f signature verify ops in 3.00s
+version: 3.5.5
+built on: Wed Aug 26 11:58:23 2026 UTC
+options: bn(64,64)
+compiler: gcc -fPIC -pthread -m64 -Wa,--noexecstack -Wall -fzero-call-used-regs=used-gpr -Wa,--noexecstack -g -O2 -Werror=implicit-function-declaration -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -ffile-prefix-map=/build/openssl-YuD4uC/openssl-3.5.5=. -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -fcf-protection -fdebug-prefix-map=/build/openssl-YuD4uC/openssl-3.5.5=/usr/src/openssl-3.5.5-1ubuntu3.5 -DOPENSSL_USE_NODELETE -DL_ENDIAN -DOPENSSL_PIC -DOPENSSL_BUILDING_OPENSSL -DZLIB -DZSTD -DNDEBUG -Wdate-time -D_FORTIFY_SOURCE=3
+CPUINFO: OPENSSL_ia32cap=0xfefa3203478bffff:0x00000000008c2529:0x0000000030000400:0x0000000000000000:0x0000000000000000
+                               keygen     signs    verify keygens/s    sign/s  verify/s
+                     rsa512 0.002712s 0.000032s 0.000002s     368.7   31198.7  551985.7
+                    rsa1024 0.006865s 0.000068s 0.000004s     145.7   14708.0  229667.7
+                    rsa2048 0.041507s 0.000453s 0.000014s      24.1    2209.3   73100.0
+                    rsa3072 0.109643s 0.001360s 0.000028s       9.1     735.3   36352.3
+                    rsa4096 0.461429s 0.003046s 0.000047s       2.2     328.3   21249.7
+                    rsa7680 5.690000s 0.029412s 0.000163s       0.2      34.0    6132.7
+                   rsa15360 45.440000s 0.150000s 0.000609s       0.0       6.7    1643.0
+                    dsa1024 0.000129s 0.000105s 0.000061s    7763.0    9480.0   16337.7
+                    dsa2048 0.000396s 0.000254s 0.000180s    2525.7    3943.0    5555.3
+                  ML-DSA-44 0.000104s 0.000583s 0.000115s    9595.0    1715.7    8694.7
+                  ML-DSA-65 0.000179s 0.000932s 0.000178s    5595.7    1073.3    5606.3
+                  ML-DSA-87 0.000262s 0.001067s 0.000274s    3809.6     937.3    3644.0
+          SLH-DSA-SHA2-128s 0.092727s 0.708000s 0.000698s      10.8       1.4    1433.0
+          SLH-DSA-SHA2-128f 0.001495s 0.034713s 0.002044s     668.8      28.8     489.3
+          SLH-DSA-SHA2-192s 0.135217s 1.263333s 0.001014s       7.4       0.8     986.0
+          SLH-DSA-SHA2-192f 0.002132s 0.056111s 0.003024s     469.0      17.8     330.7
+          SLH-DSA-SHA2-256s 0.089706s 1.123333s 0.001536s      11.1       0.9     651.0
+          SLH-DSA-SHA2-256f 0.005587s 0.114815s 0.003052s     179.0       8.7     327.7
+         SLH-DSA-SHAKE-128s 0.105862s 0.805000s 0.000878s       9.4       1.2    1138.3
+         SLH-DSA-SHAKE-128f 0.001672s 0.038718s 0.002259s     598.0      25.8     442.7
+         SLH-DSA-SHAKE-192s 0.156000s 1.426667s 0.001237s       6.4       0.7     808.7
+         SLH-DSA-SHAKE-192f 0.002463s 0.062708s 0.003319s     406.0      15.9     301.3
+         SLH-DSA-SHAKE-256s 0.103000s 1.243333s 0.001712s       9.7       0.8     584.1
+         SLH-DSA-SHAKE-256f 0.006479s 0.130417s 0.003436s     154.3       7.7     291.0
